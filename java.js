@@ -20,7 +20,7 @@ function changeHeading2() {
 
 function changeBackground() {
 
-    document.getElementById("background").style.background = "radial-gradient(rgba(41, 157, 92, 0), #f2e8b9)";
+    document.getElementById("background").style.background = "radial-gradient(rgba(57, 111, 194, 1), #f2e8b9)";
     document.getElementById("background2").style.background = "linear-gradient(to right, orange , white)";
 
 
